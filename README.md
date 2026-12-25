@@ -1,16 +1,57 @@
-# React + Vite
+# My Profile Card
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal profile card website built using **React.js, HTML, and CSS**.
 
-Currently, two official plugins are available:
+## About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project showcases my personal profile with a clean and simple user interface. It includes my profile photo, name, professional introduction, and resume.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Personal profile card
+- Profile picture
+- Responsive design
+- Resume PDF access
+- Clean user interface
+
+## How to Run the Project
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/abhay-awchar/my-profile-card.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd my-profile-card
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+## Developer
+
+**Abhay Awchar**
+
+GitHub: [abhay-awchar](https://github.com/abhay-awchar)
+
+LinkedIn: [Abhay Awchar](https://www.linkedin.com/in/abhay-awchar)
